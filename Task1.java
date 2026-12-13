@@ -1,9 +1,9 @@
 import java.util.*;
 class Task1{
     public static void main(String[] args) {
-        drivers_Eligiblity();
+        driversEligibility();
     }
-    public static void drivers_Eligiblity(){
+    public static void driversEligibility(){
         Scanner sc = new Scanner(System.in);
         int index =0;
         String [] drivers = new String[5];
@@ -31,9 +31,9 @@ class Task1{
                 System.out.println("You are not eligible,"+name);
             }
         }
-        System.out.println("\n Eligible drivers:\n");
-        for(String driver:drivers){
-            System.out.println(driver);
+        System.out.println("\nEligible drivers:\n");
+        for(int i =0;i<index;i++){
+            System.out.println(drivers[i]);
         }
         System.out.println("---------------Thank You---------------");
 
